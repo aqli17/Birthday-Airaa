@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Aira! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HALAMAN PIN -->
+    <div id="passwordScreen">
+        <div class="password-card">
+            <h1>A Little Secret 💗</h1>
+            <p>Enter the secret code</p>
+
+            <div class="pin-dots">
+                <span class="pin-dot" id="dot1"></span>
+                <span class="pin-dot" id="dot2"></span>
+                <span class="pin-dot" id="dot3"></span>
+                <span class="pin-dot" id="dot4"></span>
+                <span class="pin-dot" id="dot5"></span>
+                <span class="pin-dot" id="dot6"></span>
+            </div>
+
+            <div class="keypad">
+                <button onclick="pressNumber('1')">1</button>
+                <button onclick="pressNumber('2')">2</button>
+                <button onclick="pressNumber('3')">3</button>
+                <button onclick="pressNumber('4')">4</button>
+                <button onclick="pressNumber('5')">5</button>
+                <button onclick="pressNumber('6')">6</button>
+                <button onclick="pressNumber('7')">7</button>
+                <button onclick="pressNumber('8')">8</button>
+                <button onclick="pressNumber('9')">9</button>
+                <button onclick="deleteNumber()">⌫</button>
+                <button onclick="pressNumber('0')">0</button>
+                <button onclick="checkPassword()">✓</button>
+            </div>
+
+            <p id="passwordMessage"></p>
+            <small>A special little surprise for you 🎀</small>
+        </div>
+    </div>
+
+    <!-- ISI WEBSITE -->
+    <main id="mainContent" style="display: none;">
+<div class="floating-hearts">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>💕</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>💗</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>💕</span>
+    <span>♥</span>
+    <span>💗</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>💕</span>
+    <span>♡</span>
+    <span>💗</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>💕</span>
+</div>
+
+       <div class="container">
+
+    <h1>Happy Birthday, ADULL! ❤️</h1>
+
+    <p>
+        Selamat ulang tahun, Khumaira Dwi Andra.
+
+        Hari ini adalah hari spesial untuk seseorang
+        yang sangat berarti.
+
+        Semoga hari-harimu selalu dipenuhi kebahagiaan.
+    </p>
+
+<!-- MUSIC PLAYER -->
+
+<section class="music-section">
+
+    <div class="music-card">
+
+        <div class="music-icon">🎵</div>
+
+        <h2>A Song For You</h2>
+
+        <p class="music-subtitle">
+            A little melody for a special person ♡
+        </p>
+
+        <div class="music-disc" id="musicDisc">
+            ♫
+        </div>
+
+        <h3>About You</h3>
+        <p class="music-artist">The 1975</p>
+
+        <audio id="birthdayMusic" loop>
+            <source src="musik/The 1975 - About You (Lyrics).mp3" type="audio/mpeg">
+        </audio>
+
+        <button id="musicButton" onclick="toggleMusic()">
+            ▶ Play Music
+        </button>
+
+    </div>
+
+</section>    
+<div class="countdown-box">
+        <h2>🎀 Birthday Countdown</h2>
+        <p>Counting down to your special day...</p>
+
+        <div class="countdown" id="countdown">
+            <div class="countdown-item">
+                <span id="days">00</span>
+                <small>HARI</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="hours">00</span>
+                <small>JAM</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="minutes">00</span>
+                <small>MENIT</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="seconds">00</span>
+                <small>DETIK</small>
+            </div>
+        </div>
+
+        <p id="countdownMessage">
+            Your special moment is getting closer! 💗
+        </p>
+    </div>
+
+</div>
+<!-- GALERI FOTO AIRA -->
+
+<section class="gallery-section">
+
+    <h2>Our Little Memories 📸</h2>
+
+    <p class="gallery-subtitle">
+        A collection of beautiful moments 💗
+    </p>
+
+    <div class="photo-gallery">
+
+        <div class="polaroid">
+            <img src="foto/foto1.jpeg" alt="Kenangan Aira 1">
+            <p>Beautiful Memory ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto2.jpeg" alt="Kenangan Aira 2">
+            <p>Sweet Moments ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto3.jpeg" alt="Kenangan Aira 3">
+            <p>Little Happiness ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto4.jpeg" alt="Kenangan Aira 4">
+            <p>Forever Remembered ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto5.jpeg" alt="Kenangan Aira 5">
+            <p>Lovely Days ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto6.jpeg" alt="Kenangan Aira 6">
+            <p>One of a Kind ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto7.jpeg" alt="Kenangan Aira 7">
+            <p>Precious Moments ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto8.jpeg" alt="Kenangan Aira 8">
+            <p>Always Special ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto9.jpeg" alt="Kenangan Aira 9">
+            <p>Lovely Memories ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="foto/foto10.jpeg" alt="Kenangan Aira 10">
+            <p>With Love ♡</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- SURAT SPESIAL -->
+
+<section class="letter-section">
+
+    <div class="letter-card">
+
+        <div class="letter-icon">💌</div>
+
+        <h2>A Letter For You</h2>
+
+        <p>
+            There's something special
+            I want you to read...
+        </p>
+
+        <button id="openLetterButton" onclick="openLetter()">
+            Buka Surat 💗
+        </button>
+
+        <div id="letterContent" style="display: none;">
+
+            <div class="letter-paper">
+                <h3>Dear Aira,</h3>
+
+                <p>
+                    <p>
+  Airaaa, selamat ulang tahun! ❤️
+</p>
+
+<p>
+  Hari ini adalah hari spesial untuk Aira. Semoga bertambahnya usia membawa lebih banyak kebahagiaan, ketenangan, dan hal-hal baik dalam hidup Aira.
+</p>
+
+<p>
+  Aqli cuma ingin mengucapkan terima kasih karena Aira pernah menjadi bagian yang begitu berarti dalam cerita Aqli. Ada banyak kenangan, tawa, dan hal sederhana yang mungkin terlihat biasa, tetapi akan selalu punya tempat tersendiri.
+</p>
+
+<p>
+  Aqli berharap Aira selalu diberikan kesehatan, dimudahkan dalam setiap langkah, dikelilingi orang-orang baik, dan diberi kekuatan ketika menghadapi hari-hari yang tidak mudah.
+</p>
+
+<p>
+  Jangan lupa untuk tetap menghargai diri sendiri, ya, Aira. Aira pantas mendapatkan banyak hal baik dan kebahagiaan.
+</p>
+
+<p>
+  Sekali lagi, happy birthday, Aira. Semoga tahun ini menjadi salah satu bab paling indah dalam hidup Aira.
+</p>
+
+</p>
+                </p>
+
+                <p>
+                    With love, ♡
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="closing-section">
+  <div class="closing-card">
+    <div class="closing-icon">🌷</div>
+    <h2>Before You Go...</h2>
+    <p class="closing-subtitle">
+      There's one last thing I want to say ♡
+    </p>
+
+    <button id="closingButton" onclick="openClosing()">
+      Pesan Terakhir 💌
+    </button>
+
+    <div id="closingContent" style="display: none;">
+      <div class="closing-message">
+        <h3>One Last Message ❤️</h3>
+        <p>
+          <p>
+  Airaaa, sebelum halaman ini berakhir, Aqli cuma mau menyampaikan satu hal.
+</p>
+
+<p>
+  Terima kasih sudah menjadi seseorang yang begitu berarti dalam cerita Aqli. Kehadiran Aira membawa banyak warna, tawa, dan kenangan yang akan selalu punya tempat tersendiri.
+</p>
+
+<p>
+  Aqli nggak berharap Aira selalu punya hari yang sempurna. Aqli cuma berharap Aira selalu punya kekuatan untuk melewati hari-hari yang sulit dan selalu menemukan alasan untuk bahagia.
+</p>
+
+<p>
+  Ke mana pun langkah Aira nanti membawa Aira, semoga selalu ada hal baik yang menanti. Tetaplah menjadi Aira yang punya banyak mimpi dan jangan pernah berhenti memperjuangkan hal-hal yang Aira inginkan.
+</p>
+
+<p>
+  Happy Birthday sekali lagi, Aira. Semoga tahun ini menjadi salah satu bab paling indah dalam hidup Aira.
+</p>
+
+</p>
+        </p>
+        <p>With love, Aqli ♡</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- SPECIAL GIFT -->
+
+<section class="gift-section">
+
+    <div class="gift-card">
+
+        <div class="gift-icon">🎁</div>
+
+        <h2>A Little Surprise For You</h2>
+
+        <p>
+            There's one more little thing
+            waiting for Aira ♡
+        </p>
+
+        <button id="openGiftButton" onclick="openGift()">
+            Buka Hadiah 🎀
+        </button>
+
+        <div id="giftContent" style="display: none;">
+
+            <div class="gift-message">
+                <h3>For Aira ❤️</h3>
+
+                <p>
+                    <p>
+  Airaaa, ini ada sedikit hadiah kecil dari Aqli. 🎁
+</p>
+
+<p>
+  Mungkin hadiah ini sederhana, tetapi Aqli berharap bisa menjadi salah satu hal kecil yang membuat hari ulang tahun Aira terasa lebih istimewa.
+</p>
+
+<p>
+  Semoga Aira selalu menemukan kebahagiaan dalam hal-hal sederhana, punya banyak alasan untuk tersenyum, dan tidak pernah kehilangan semangat untuk mengejar semua impian Aira.
+</p>
+
+<p>
+  Enjoy your special day, Aira! ❤️
+</p>
+
+                </p>
+
+                <p>
+                    With love, Aqli ♡
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<button id="backToTop" onclick="scrollToTop()" title="Back to Top">
+  ↑
+</button>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
