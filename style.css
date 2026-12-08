@@ -100,65 +100,80 @@ body {
 #mainContent {
     width: 100%;
 }
+
 /* BIRTHDAY COUNTDOWN */
 
 .countdown-box {
-    margin: 30px 0;
-    padding: 22px 15px;
-    background: linear-gradient(135deg, #fff0f5, #ffe4ec);
-    border: 1px solid #f7d2e0;
-    border-radius: 20px;
-    box-shadow:
-        0 8px 25px rgba(232, 184, 202, 0.45),
-        0 2px 8px rgba(214, 107, 145, 0.08);
+    max-width: 520px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #fff7fa, #ffe4ee);
+    border: 1px solid #f4c8d9;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(214, 107, 145, 0.16);
     text-align: center;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.countdown-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(214, 107, 145, 0.22);
+.countdown-lock {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    font-size: 30px;
+    box-shadow: 0 5px 15px rgba(214, 107, 145, 0.15);
 }
 
 .countdown-box h2 {
     color: #d66b91;
-    font-size: 23px;
+    font-size: 25px;
+    margin-bottom: 8px;
 }
 
-.countdown-box p {
-    color: #9b536d;
+.countdown-subtitle {
+    color: #a45d78;
     font-size: 14px;
+    margin-bottom: 22px;
 }
 
 .countdown {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 8px;
-    margin: 15px 0;
+    gap: 10px;
+    margin: 20px 0;
 }
 
 .countdown-item {
     background: white;
-    border-radius: 12px;
-    padding: 12px 5px;
+    border: 1px solid #f8dce7;
+    border-radius: 15px;
+    padding: 15px 5px;
+    box-shadow: 0 4px 12px rgba(214, 107, 145, 0.08);
 }
 
 .countdown-item span {
     display: block;
     color: #d66b91;
-    font-size: 26px;
+    font-size: 27px;
     font-weight: bold;
 }
 
 .countdown-item small {
-    color: #9b536d;
+    color: #a45d78;
     font-size: 10px;
+    letter-spacing: 1px;
 }
 
 #countdownMessage {
     color: #c45c83;
     font-style: italic;
+    font-size: 13px;
+    margin-top: 18px;
 }
+
 
 @media screen and (max-width: 600px) {
     .countdown-item span {
@@ -847,4 +862,144 @@ button:active {
   transform: scale(0.93);
   box-shadow: 0 2px 6px rgba(190, 100, 140, 0.15);
   transition: 0.1s ease;
+}
+/* OWNER ACCESS BUTTON */
+
+.owner-access-button {
+    display: block;
+    margin: 25px auto 5px;
+    padding: 10px 22px;
+    background: white;
+    color: #d66b91;
+    border: 1px solid #f2bfd2;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(214, 107, 145, 0.12);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.owner-access-button:hover {
+    background: #ffe4ee;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(214, 107, 145, 0.2);
+}
+
+/* SCRATCH TO REVEAL */
+
+.scratch-section {
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.scratch-card {
+    max-width: 480px;
+    margin: auto;
+    padding: 25px 18px;
+    background: linear-gradient(145deg, #fff5f8, #ffe5ef);
+    border: 1px solid #f5cbdc;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(214, 107, 145, 0.15);
+}
+
+.scratch-icon {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.scratch-header h2 {
+    color: #d66b91;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.scratch-header p {
+    color: #a45d78;
+    font-size: 13px;
+}
+
+.scratch-area {
+    position: relative;
+    width: 100%;
+    min-height: 230px;
+    margin: 22px auto 12px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #f5cbdc;
+}
+
+.scratch-message {
+    position: absolute;
+    inset: 0;
+    padding: 22px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(145deg, #fffafd, #fff0f5);
+}
+
+.scratch-message h3 {
+    color: #d66b91;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.scratch-message p {
+    color: #92516c;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.scratch-message .scratch-signature {
+    color: #d66b91;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+#scratchCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.scratch-hint {
+    color: #c45c83;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+/* TYPEWRITER MESSAGE */
+
+.typewriter-text {
+    color: #92516c;
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre-line;
+    text-align: left;
+    min-height: 100px;
+}
+
+.typewriter-text::after {
+    content: "▋";
+    color: #d66b91;
+    animation: blinkCursor 0.8s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        opacity: 0;
+    }
+}
+
+.typewriter-signature {
+    color: #d66b91;
+    font-weight: bold;
+    margin-top: 20px;
 }

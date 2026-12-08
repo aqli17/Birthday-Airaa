@@ -42,7 +42,89 @@
             <small>A special little surprise for you 🎀</small>
         </div>
     </div>
+<!-- HALAMAN COUNTDOWN -->
+<div id="countdownScreen" style="display: none;">
 
+    <div class="container">
+
+        <!-- COUNTDOWN -->
+<div class="countdown-box">
+        <div class="countdown-lock">🔒</div>
+
+<h2>A Little Surprise ♡</h2>
+
+<p class="countdown-subtitle">
+    Something special is waiting for you...
+</p>
+
+        <div class="countdown" id="countdown">
+            <div class="countdown-item">
+                <span id="days">00</span>
+                <small>HARI</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="hours">00</span>
+                <small>JAM</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="minutes">00</span>
+                <small>MENIT</small>
+            </div>
+
+            <div class="countdown-item">
+                <span id="seconds">00</span>
+                <small>DETIK</small>
+            </div>
+        </div>
+
+        <p id="countdownMessage">
+            Your special moment is getting closer! 💗
+        </p>
+    </div>
+        <button class="owner-access-button" onclick="showOwnerPin()">
+    Akses Pemilik ♡
+</button>
+
+    </div>
+
+</div>
+<!-- PIN KHUSUS PEMILIK -->
+<div id="ownerPinScreen" style="display: none;">
+    <div class="password-card">
+        <h1>Owner Access 💗</h1>
+        <p>Enter the owner's secret code</p>
+
+        <div class="pin-dots">
+            <span class="pin-dot" id="ownerDot1"></span>
+            <span class="pin-dot" id="ownerDot2"></span>
+            <span class="pin-dot" id="ownerDot3"></span>
+            <span class="pin-dot" id="ownerDot4"></span>
+            <span class="pin-dot" id="ownerDot5"></span>
+            <span class="pin-dot" id="ownerDot6"></span>
+        </div>
+
+        <div class="keypad">
+            <button onclick="pressOwnerNumber('1')">1</button>
+            <button onclick="pressOwnerNumber('2')">2</button>
+            <button onclick="pressOwnerNumber('3')">3</button>
+            <button onclick="pressOwnerNumber('4')">4</button>
+            <button onclick="pressOwnerNumber('5')">5</button>
+            <button onclick="pressOwnerNumber('6')">6</button>
+            <button onclick="pressOwnerNumber('7')">7</button>
+            <button onclick="pressOwnerNumber('8')">8</button>
+            <button onclick="pressOwnerNumber('9')">9</button>
+            <button onclick="deleteOwnerNumber()">⌫</button>
+            <button onclick="pressOwnerNumber('0')">0</button>
+            <button onclick="checkOwnerPassword()">✓</button>
+        </div>
+
+        <p id="ownerPasswordMessage"></p>
+
+        <button onclick="backToCountdown()">Kembali ♡</button>
+    </div>
+</div>
     <!-- ISI WEBSITE -->
     <main id="mainContent" style="display: none;">
 <div class="floating-hearts">
@@ -113,36 +195,6 @@
     </div>
 
 </section>    
-<div class="countdown-box">
-        <h2>🎀 Birthday Countdown</h2>
-        <p>Counting down to your special day...</p>
-
-        <div class="countdown" id="countdown">
-            <div class="countdown-item">
-                <span id="days">00</span>
-                <small>HARI</small>
-            </div>
-
-            <div class="countdown-item">
-                <span id="hours">00</span>
-                <small>JAM</small>
-            </div>
-
-            <div class="countdown-item">
-                <span id="minutes">00</span>
-                <small>MENIT</small>
-            </div>
-
-            <div class="countdown-item">
-                <span id="seconds">00</span>
-                <small>DETIK</small>
-            </div>
-        </div>
-
-        <p id="countdownMessage">
-            Your special moment is getting closer! 💗
-        </p>
-    </div>
 
 </div>
 <!-- GALERI FOTO AIRA -->
@@ -273,49 +325,6 @@
 
 </section>
 
-<section class="closing-section">
-  <div class="closing-card">
-    <div class="closing-icon">🌷</div>
-    <h2>Before You Go...</h2>
-    <p class="closing-subtitle">
-      There's one last thing I want to say ♡
-    </p>
-
-    <button id="closingButton" onclick="openClosing()">
-      Pesan Terakhir 💌
-    </button>
-
-    <div id="closingContent" style="display: none;">
-      <div class="closing-message">
-        <h3>One Last Message ❤️</h3>
-        <p>
-          <p>
-  Airaaa, sebelum halaman ini berakhir, Aqli cuma mau menyampaikan satu hal.
-</p>
-
-<p>
-  Terima kasih sudah menjadi seseorang yang begitu berarti dalam cerita Aqli. Kehadiran Aira membawa banyak warna, tawa, dan kenangan yang akan selalu punya tempat tersendiri.
-</p>
-
-<p>
-  Aqli nggak berharap Aira selalu punya hari yang sempurna. Aqli cuma berharap Aira selalu punya kekuatan untuk melewati hari-hari yang sulit dan selalu menemukan alasan untuk bahagia.
-</p>
-
-<p>
-  Ke mana pun langkah Aira nanti membawa Aira, semoga selalu ada hal baik yang menanti. Tetaplah menjadi Aira yang punya banyak mimpi dan jangan pernah berhenti memperjuangkan hal-hal yang Aira inginkan.
-</p>
-
-<p>
-  Happy Birthday sekali lagi, Aira. Semoga tahun ini menjadi salah satu bab paling indah dalam hidup Aira.
-</p>
-
-</p>
-        </p>
-        <p>With love, Aqli ♡</p>
-      </div>
-    </div>
-  </div>
-</section>
 <!-- SPECIAL GIFT -->
 
 <section class="gift-section">
@@ -368,6 +377,67 @@
 
     </div>
 
+</section>
+<!-- SCRATCH TO REVEAL -->
+
+<section class="scratch-section">
+
+    <div class="scratch-card">
+
+        <div class="scratch-header">
+            <div class="scratch-icon">💗</div>
+            <h2>A Little Secret For You ♡</h2>
+            <p>Scratch here to reveal your little surprise...</p>
+        </div>
+
+        <div class="scratch-area">
+
+            <div class="scratch-message">
+                <h3>A Little Message ❤️</h3>
+
+                <p>
+                    Di umurnya yang 18 tahun ini, senang selalu dan bahagia selalu ya raa!
+                    dibalik itu, ada aqli juga yang sayang sekali dengan aira.
+                </p>
+
+                <p class="scratch-signature">
+                    Happy Birthday, Aira! ♡ — Aqli
+                </p>
+            </div>
+
+            <canvas id="scratchCanvas"></canvas>
+
+        </div>
+
+        <p class="scratch-hint">
+            Use your finger or mouse to scratch ♡
+        </p>
+
+    </div>
+
+</section>
+<section class="closing-section">
+  <div class="closing-card">
+    <div class="closing-icon">🌷</div>
+    <h2>Before You Go...</h2>
+    <p class="closing-subtitle">
+      There's one last thing I want to say ♡
+    </p>
+
+    <button id="closingButton" onclick="openClosing()">
+      Pesan Terakhir 💌
+    </button>
+
+    <div id="closingContent" style="display: none;">
+      <div class="closing-message">
+        <h3>One Last Message ❤️</h3>
+
+<div id="typewriterText" class="typewriter-text"></div>
+
+<p class="typewriter-signature">With love, Aqli ♡</p>
+      </div>
+    </div>
+  </div>
 </section>
 <button id="backToTop" onclick="scrollToTop()" title="Back to Top">
   ↑
