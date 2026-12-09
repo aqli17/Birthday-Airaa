@@ -285,6 +285,7 @@ let scratchInitialized = false;
 
 function setupScratchCard() {
     if (!scratchCanvas || !scratchArea) return;
+    if (scratchInitialized) return;
 
     const rect = scratchArea.getBoundingClientRect();
 
@@ -399,3 +400,41 @@ window.addEventListener("load", setupScratchCard);
 
 window.addEventListener("resize", setupScratchCard);
 setupScratchCard();
+function showPinHint() {
+    const hint = document.getElementById("pinHint");
+
+    if (hint.style.display === "none") {
+        hint.style.display = "block";
+    } else {
+        hint.style.display = "none";
+    }
+}
+/* OUR LITTLE MEMORIES */
+
+function playMemories() {
+    const button = document.getElementById("playMemoriesButton");
+    const container = document.getElementById("memoriesVideoContainer");
+    const video = document.getElementById("memoriesVideo");
+
+    button.style.display = "none";
+    container.style.display = "block";
+
+    video.play().catch(error => {
+        console.log("Video gagal diputar:", error);
+        button.style.display = "block";
+    });
+}
+
+function memoriesFinished() {
+    const video = document.getElementById("memoriesVideo");
+    video.currentTime = 0;
+}
+/* FINAL VIDEO SECTION */
+
+function openFinalVideo() {
+    const button = document.getElementById("continueVideoButton");
+    const content = document.getElementById("finalVideoContent");
+
+    button.style.display = "none";
+    content.style.display = "block";
+}

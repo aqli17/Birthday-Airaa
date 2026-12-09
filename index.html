@@ -39,7 +39,17 @@
             </div>
 
             <p id="passwordMessage"></p>
-            <small>A special little surprise for you 🎀</small>
+
+<button class="hint-button" onclick="showPinHint()">
+    Need a hint? 💌
+</button>
+
+<p id="pinHint" style="display: none;">
+    Clue: Tanggal yang menjadi awal dari sebuah cerita.
+    Coba ingat hari spesial kita ♡
+</p>
+
+<small>A special little surprise for you 🎀</small> you 🎀</small>
         </div>
     </div>
 <!-- HALAMAN COUNTDOWN -->
@@ -261,6 +271,45 @@
 
     </div>
 
+
+<!-- OUR LITTLE MEMORIES -->
+
+<section class="memories-section">
+
+    <div class="memories-card">
+
+        <div class="memories-icon">🎞️</div>
+
+        <h2>Our Little Memories ♡</h2>
+
+        <p>
+            A little collection of memories
+            that will always be special...
+        </p>
+
+        <button id="playMemoriesButton" onclick="playMemories()">
+            Play Our Memories ♡
+        </button>
+
+        <div id="memoriesVideoContainer" style="display: none;">
+
+            <video
+                id="memoriesVideo"
+                controls
+                playsinline
+                preload="metadata"
+                onended="memoriesFinished()"
+            >
+                <source src="video/memories.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+
+        </div>
+
+    </div>
+
+</section>
+
 </section>
 <!-- SURAT SPESIAL -->
 
@@ -439,6 +488,54 @@
     </div>
   </div>
 </section>
+
+<!-- A MESSAGE FROM AQLI -->
+
+<section class="final-video-section">
+
+    <div class="final-video-card">
+
+        <div class="final-video-icon">💗</div>
+
+        <h2>One Last Thing...</h2>
+
+        <p>
+            There's one more thing Aqli
+            wants to share with Aira...
+        </p>
+
+        <button id="continueVideoButton" onclick="openFinalVideo()">
+            Continue ♡
+        </button>
+
+        <div id="finalVideoContent" style="display: none;">
+
+            <h3>A Message From Aqli ❤️</h3>
+
+            <p>
+                A little message, made especially for Aira.
+            </p>
+
+            <video
+                id="aqliMessageVideo"
+                controls
+                playsinline
+                preload="metadata"
+            >
+                <source src="video/aqli-message.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+        <div id="finalBirthdayMessage" style="display: none;">
+            <h3>Happy 18th Birthday, Aira! ♡</h3>
+            <p>With love, Aqli ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to Top">
   ↑
 </button>

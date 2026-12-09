@@ -1003,3 +1003,172 @@ button:active {
     font-weight: bold;
     margin-top: 20px;
 }
+/* PIN HINT BUTTON */
+
+.hint-button {
+    display: block;
+    margin: 20px auto 12px;
+    padding: 10px 22px;
+    border: 1px solid #f3bfd2;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #fff0f6, #ffe0eb);
+    color: #c45d83;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(214, 107, 145, 0.12);
+    transition: 0.3s ease;
+}
+
+.hint-button:hover {
+    background: linear-gradient(135deg, #f9d5e3, #f5bfd2);
+    transform: translateY(-2px);
+}
+
+#pinHint {
+    max-width: 260px;
+    margin: 10px auto 15px;
+    padding: 12px 15px;
+    border-radius: 15px;
+    background: #fff0f6;
+    border: 1px dashed #e9a7bf;
+    color: #92516c;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* OUR LITTLE MEMORIES */
+
+.memories-section {
+    margin: 35px 0;
+    padding: 0 15px;
+}
+
+.memories-card {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px 18px;
+    text-align: center;
+    background: linear-gradient(145deg, #fff5f8, #ffe8f0);
+    border: 1px solid #f8d4e1;
+    border-radius: 22px;
+    box-shadow: 0 6px 20px rgba(214, 107, 145, 0.12);
+}
+
+.memories-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.memories-card h2 {
+    color: #d66b91;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.memories-card p {
+    color: #92516c;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+#playMemoriesButton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #e89ab5, #c85d86);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(200, 93, 134, 0.2);
+}
+
+#memoriesVideoContainer {
+    width: 100%;
+    margin-top: 20px;
+}
+#memoriesVideo {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 16px;
+    background: transparent;
+    object-fit: contain;
+}
+
+/* FINAL VIDEO SECTION */
+
+.final-video-section {
+    margin: 35px 0;
+    padding: 0 15px;
+}
+
+.final-video-card {
+    max-width: 500px;
+    margin: auto;
+    padding: 28px 20px;
+    text-align: center;
+    background: linear-gradient(145deg, #fff5f8, #ffe4ed);
+    border: 1px solid #f5cddd;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(214, 107, 145, 0.15);
+}
+
+.final-video-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.final-video-card h2 {
+    color: #d66b91;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.final-video-card h3 {
+    color: #c85d86;
+    font-size: 19px;
+    margin: 22px 0 12px;
+}
+
+.final-video-card p {
+    color: #92516c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+#continueVideoButton {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #e89ab5, #c85d86);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(200, 93, 134, 0.2);
+}
+
+
+#aqliMessageVideo {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 16px;
+    background: #000;
+}
+
+#finalBirthdayMessage {
+    margin-top: 25px;
+    padding: 20px 12px;
+    background: #fff0f6;
+    border-radius: 18px;
+}
