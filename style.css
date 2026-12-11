@@ -1172,3 +1172,307 @@ button:active {
     background: #fff0f6;
     border-radius: 18px;
 }
+
+/* =========================
+   A LITTLE PLACE FOR YOUR FEELINGS
+========================= */
+
+.feelings-section {
+    padding: 55px 18px;
+    margin: 40px 0;
+}
+
+.feelings-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+    background: linear-gradient(145deg, #fff7fa, #ffe8f0);
+    border: 1px solid #f5d0df;
+    border-radius: 28px;
+    box-shadow: 0 8px 25px rgba(214, 107, 145, 0.12);
+}
+
+.feelings-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.feelings-card h2 {
+    color: #c85d86;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.feelings-card > p {
+    color: #946779;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.feelings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.feeling-button {
+    border: 1px solid #f3cfdd;
+    border-radius: 20px;
+    padding: 12px 8px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #a64f73;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feeling-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 16px rgba(200, 93, 134, 0.15);
+}
+
+.feeling-button img {
+    width: 100%;
+    max-width: 125px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.feeling-button span {
+    display: block;
+    line-height: 1.5;
+}
+
+@media (max-width: 380px) {
+    .feelings-grid {
+        gap: 10px;
+    }
+
+    .feeling-button {
+        font-size: 12px;
+    }
+
+    .feelings-card h2 {
+        font-size: 22px;
+    }
+}
+
+/* =========================
+   FEELING MESSAGE PAGE
+========================= */
+
+.feeling-message-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 55px 18px;
+    margin: 40px 0;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Original photo background */
+
+.feeling-message-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(
+            rgba(255, 226, 238, 0.72),
+            rgba(255, 226, 238, 0.82)
+        ),
+        url("perasaan/kenangan-asli.jpeg") center/cover no-repeat;
+    filter: blur(3px);
+    transform: scale(1.04);
+}
+
+/* Cutout photo background layer */
+
+.feeling-message-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        url("perasaan/kenangan-cutout.png") center bottom/contain no-repeat;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+/* Message card */
+
+.feeling-message-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 30px 22px;
+    text-align: center;
+    background: rgba(255, 249, 252, 0.91);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 26px;
+    box-shadow: 0 10px 30px rgba(170, 91, 125, 0.18);
+    backdrop-filter: blur(8px);
+}
+
+.feeling-message-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.feeling-message-card h2 {
+    color: #c85d86;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.feeling-message-content {
+    color: #87576b;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: left;
+    white-space: pre-line;
+}
+
+.feeling-message-content p {
+    margin-bottom: 15px;
+}
+
+#backToFeelings {
+    margin-top: 25px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #e89ab5, #c85d86);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#backToFeelings:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 380px) {
+    .feeling-message-card {
+        padding: 25px 17px;
+    }
+
+    .feeling-message-card h2 {
+        font-size: 21px;
+    }
+
+    .feeling-message-content {
+        font-size: 14px;
+    }
+}
+
+/* =========================
+   FEELINGS ANIMATIONS
+========================= */
+
+/* Mood buttons entrance */
+
+.feeling-button {
+    animation: feelingFadeIn 0.7s ease both;
+}
+
+.feeling-button:nth-child(2) {
+    animation-delay: 0.08s;
+}
+
+.feeling-button:nth-child(3) {
+    animation-delay: 0.16s;
+}
+
+.feeling-button:nth-child(4) {
+    animation-delay: 0.24s;
+}
+
+.feeling-button:nth-child(5) {
+    animation-delay: 0.32s;
+}
+
+.feeling-button:nth-child(6) {
+    animation-delay: 0.40s;
+}
+
+.feeling-button:nth-child(7) {
+    animation-delay: 0.48s;
+}
+
+.feeling-button:nth-child(8) {
+    animation-delay: 0.56s;
+}
+
+@keyframes feelingFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Message card entrance */
+
+.feeling-message-card {
+    animation: messageAppear 0.65s ease both;
+}
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Soft hover effect */
+
+.feeling-button img {
+    transition: transform 0.3s ease;
+}
+
+.feeling-button:hover img {
+    transform: scale(1.06);
+}
+
+/* Button interaction */
+
+#backToFeelings {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#backToFeelings:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(200, 93, 134, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .feeling-button,
+    .feeling-message-card {
+        animation: none;
+    }
+
+    .feeling-button img,
+    #backToFeelings {
+        transition: none;
+    }
+}

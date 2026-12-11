@@ -438,3 +438,181 @@ function openFinalVideo() {
     button.style.display = "none";
     content.style.display = "block";
 }
+
+/* =========================
+   A LITTLE PLACE FOR YOUR FEELINGS
+========================= */
+
+const feelingMessages = {
+    sad: {
+        title: "For You, Airaaa 🥺",
+        message: `Airaaa, kenapaa sedihh? 🥺
+
+Sini, jangan terlalu keras sama diri sendiri yaa. Ndaa semua hal harus berjalan sesuai keinginan Aira, dan ndaa semua hari juga harus selalu menyenangkan.
+
+Kalau memang hari ini terasa berat, istirahat duluu. Jangan dipaksakan untuk selalu terlihat baik-baik saja.
+
+Aqli berharap besok Aira bisa menemukan sedikit kebahagiaan, walaupun cuma dari hal-hal kecil.
+
+Semangat yaaa, Airaaa. You're precious! ❤️`
+    },
+
+    happy: {
+        title: "So Happy for You! 🌷",
+        message: `EHEMMM, Airaaa lagi senang yaaa?! WKWKWK 😆💗
+
+Aqli ikut senang kalau Aira sedang punya hari yang menyenangkan. Nikmati terus kebahagiaan ituuu.
+
+Jangan lupa bersyukur atas hal-hal kecil yang bikin Aira tersenyum hari ini.
+
+Semoga besok, lusa, dan hari-hari berikutnya selalu ada alasan baru buat Aira bahagia.
+
+Keep that beautiful smile, Airaaa! 🌷`
+    },
+
+    motivation: {
+        title: "You Can Do It, Aira! ✨",
+        message: `Airaaa, semangatt yaaa!! ❤️
+
+Aqli tahu setiap orang punya perjalanan masing-masing. Jadi ndaa perlu membandingkan langkah Aira dengan orang lain.
+
+Kalau hari ini belum berhasil, bukan berarti Aira gagal. Coba lagi pelan-pelan, satu per satu.
+
+Jangan pernah menyerah sama mimpi-mimpi yang ingin Aira capai.
+
+Aqli berharap suatu hari nanti Aira bisa melihat ke belakang dan bangga karena sudah bertahan sejauh ini.
+
+YOU CAN DO IT, AIRA!! ✨`
+    },
+
+    tired: {
+        title: "Take a Little Rest, Aira 💤",
+        message: `Airaaa, capek yaaa hari inii? 🥺
+
+Sini istirahat duluu. Ndaa perlu menyelesaikan semuanya dalam satu hari.
+
+Jangan lupa makan, minum air putih, dan tidur yang cukup yaa.
+
+Aira juga manusia yang boleh merasa lelah. Ndaa harus selalu memaksakan diri untuk kuat setiap saat.
+
+Take your time, Airaaa. Besok masih ada kesempatan untuk mencoba lagi. 💗`
+    },
+
+    alone: {
+        title: "A Little Reminder for You 🧸",
+        message: `Airaaa, lagi merasa sendirian yaa?
+
+Kadang memang ada saatnya kita merasa ndaa ada yang benar-benar mengerti apa yang sedang dirasakan.
+
+Tapi Aira harus tahu, perasaan Aira itu penting. Jangan pernah merasa kalau keberadaan Aira ndaa berarti.
+
+Kalau memungkinkan, coba cerita ke seseorang yang Aira percaya yaa. Ndaa perlu memendam semuanya sendirian.
+
+Please be kind to yourself, Airaaa. 🧸`
+    },
+
+    overthinking: {
+        title: "One Thing at a Time, Aira 🌙",
+        message: `Airaaa, pikirannya lagi ke mana-mana yaaa? WKWK 🥺
+
+Coba tarik napas duluu. Pelan-pelan aja.
+
+Ndaa semua hal harus dipikirkan sekarang, ndaa semua pertanyaan juga harus punya jawaban hari ini.
+
+Jangan terlalu jauh mengkhawatirkan sesuatu yang belum tentu terjadi.
+
+Fokus sama apa yang bisa Aira lakukan hari ini. Sisanya, biarkan waktu membantu menjawab.
+
+One thing at a time, okay? 🌙`
+    },
+
+    message: {
+        title: "A Message From Aqli 💌",
+        message: `Haiii Airaaa! Ada pesan kecil dari Aqli nihh. ❤️
+
+Terima kasih yaa karena pernah menjadi bagian dari cerita dan kenangan yang begitu berarti buat Aqli.
+
+Ada banyak hal sederhana yang mungkin terlihat biasa, tetapi ternyata punya tempat tersendiri di ingatan Aqli.
+
+Aqli cuma berharap Aira selalu dikelilingi hal-hal baik, dipertemukan dengan orang-orang yang tulus, dan diberikan banyak alasan untuk tersenyum.
+
+Jaga diri baik-baik yaaa, Airaaa. Jangan lupa bahagiaa. 💗`
+    },
+
+    hope: {
+        title: "Keep Your Hope, Aira! 🌈",
+        message: `Airaaa, jangan kehilangan harapan yaaa. 🌈
+
+Mungkin sekarang ada beberapa hal yang belum sesuai dengan apa yang Aira inginkan. Tapi ndaa berarti semuanya akan selalu seperti ini.
+
+Masih banyak kesempatan, pengalaman, dan hal-hal indah yang belum Aira temui.
+
+Tetap percaya sama prosesnya. Ndaa apa-apa kalau harus mulai lagi dari awal, yang penting jangan berhenti percaya bahwa masa depan masih menyimpan banyak kemungkinan baik.
+
+Semoga hal-hal baik segera menemukan jalannya menuju Airaaa.
+
+Keep going, okay? ❤️`
+    }
+};
+
+
+// Open selected feeling
+let feelingTypingTimeout = null;
+document.querySelectorAll(".feeling-button").forEach(button => {
+
+    button.addEventListener("click", function () {
+
+        const feeling = this.dataset.feeling;
+        const selectedMessage = feelingMessages[feeling];
+
+        if (!selectedMessage) return;
+
+        document.getElementById("feelingMessageTitle").textContent =
+            selectedMessage.title;
+
+        const messageElement = document.getElementById("feelingMessageContent");
+
+clearTimeout(feelingTypingTimeout);
+
+messageElement.textContent = "";
+
+let typingIndex = 0;
+
+function typeFeelingMessage() {
+    if (typingIndex < selectedMessage.message.length) {
+        messageElement.textContent += selectedMessage.message.charAt(typingIndex);
+        typingIndex++;
+
+        feelingTypingTimeout = setTimeout(typeFeelingMessage, 35);
+    }
+}
+
+typeFeelingMessage();
+        document.getElementById("feelingsSection").style.display = "none";
+
+        document.getElementById("feelingMessageSection").style.display = "flex";
+
+        document.getElementById("feelingMessageSection").scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    });
+
+});
+
+
+// Back to feelings
+
+document.getElementById("backToFeelings").addEventListener("click", function () {
+clearTimeout(feelingTypingTimeout);
+    document.getElementById("feelingMessageSection").style.display = "none";
+
+    document.getElementById("feelingsSection").style.display = "block";
+
+    document.getElementById("feelingsSection").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+});
